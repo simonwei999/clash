@@ -5,6 +5,7 @@
 
 # 机场订阅
 proxy-providers:
+# 填写入口中转订阅链接，可以是良心云或者Edgetunnel
   Airport1:
     url: "填写入口中转订阅链接，可以是良心云或者Edgetunnel"
     type: http
@@ -14,7 +15,8 @@ proxy-providers:
       url: https://www.gstatic.com/generate_204
       interval: 300
     proxy: 直连
-
+    
+# 填写固定出口的订阅链接，一般是VPS或者其他住宅代理
   Airport2:
     url: "填写固定出口的订阅链接,固定VPS链接"
     type: http
