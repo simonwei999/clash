@@ -2,6 +2,7 @@
 mode: rule
 
 proxy-providers:
+# 填写中转入口的订阅连接
   Airport1:
     url: "填写中转入口订阅链接"
     type: http
@@ -12,7 +13,8 @@ proxy-providers:
       interval: 300
     path: ./proxies/airport1.yaml
     # 显式指定手机端存储路径
-
+    
+# 填写固定出口的订阅连接，比如VPS
   Airport2:
     url: "填写固定出口订阅链接"
     type: http
