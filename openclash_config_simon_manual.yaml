@@ -34,7 +34,7 @@ proxies:
   #  username:         # 用户名
   #  password:         # 密码
   #  udp: true
-  #  dialer-proxy: ♻️ 香港手动  # 指定前置代理节点组
+  #  dialer-proxy: 香港  # 指定前置代理节点组
 # 全局配置 
 mixed-port: 7890
 allow-lan: true
@@ -121,43 +121,41 @@ proxy-groups:
 #  - {name: ♻️ 美国自动, type: url-test, include-all: true, tolerance: 100, interval: 300, filter: "(?i)(?=.*(美|US|America))^((?!(港|台|日|韩|新)).)*$"}
 #  - {name: ♻️ 英国自动, type: url-test, include-all: true, tolerance: 100, interval: 300, filter: "(?i)(?=.*(英|UK|London))^((?!(港|台|日|韩|新)).)*$"}
 #  - {name: ♻️ 自动选择, type: url-test, include-all: true, tolerance: 100, interval: 300, filter: "^((?!直连).)*$"}
-#  - {name: 🌐 全部节点, type: select, include-all: true}
+#  - {name: 全部, type: select, include-all: true}
 
-#  - {name: 🚀 默认代理, type: select, proxies: [♻️ 狮城自动, ♻️ 日本自动, ♻️ 韩国自动, ♻️ 英国自动, ♻️ 香港自动, ♻️ 美国自动, ♻️ 台湾自动, ♻️ 自动选择, 🌐 全部节点, 直连]}
-#  - {name: 🐟 漏网之鱼, type: select, proxies: [♻️ 狮城自动, ♻️ 日本自动, ♻️ 韩国自动, ♻️ 英国自动, ♻️ 香港自动, ♻️ 美国自动, ♻️ 台湾自动, ♻️ 自动选择, 🌐 全部节点, 直连]}
-#  - {name: AI, type: select, proxies: [♻️ 狮城自动, ♻️ 日本自动, ♻️ 韩国自动, ♻️ 英国自动, ♻️ 香港自动, ♻️ 美国自动, ♻️ 台湾自动, ♻️ 自动选择, 🌐 全部节点]}
-#  - {name: meta, type: select, proxies: [♻️ 狮城自动, ♻️ 日本自动, ♻️ 韩国自动, ♻️ 英国自动, ♻️ 香港自动, ♻️ 美国自动, ♻️ 台湾自动, ♻️ 自动选择, 🌐 全部节点]}
-#  - {name: twitter, type: select, proxies: [♻️ 狮城自动, ♻️ 日本自动, ♻️ 韩国自动, ♻️ 英国自动, ♻️ 香港自动, ♻️ 美国自动, ♻️ 台湾自动, ♻️ 自动选择, 🌐 全部节点]}
-#  - {name: telegram, type: select, proxies: [♻️ 狮城自动, ♻️ 日本自动, ♻️ 韩国自动, ♻️ 英国自动, ♻️ 香港自动, ♻️ 美国自动, ♻️ 台湾自动, ♻️ 自动选择, 🌐 全部节点]}
-#  - {name: tiktok, type: select, proxies: [♻️ 狮城自动, ♻️ 日本自动, ♻️ 韩国自动, ♻️ 英国自动, ♻️ 香港自动, ♻️ 美国自动, ♻️ 台湾自动, ♻️ 自动选择, 🌐 全部节点]}
-#  - {name: google, type: select, proxies: [♻️ 狮城自动, ♻️ 日本自动, ♻️ 韩国自动, ♻️ 英国自动, ♻️ 香港自动, ♻️ 美国自动, ♻️ 台湾自动, ♻️ 自动选择, 🌐 全部节点]}
-#  - {name: github, type: select, proxies: [♻️ 狮城自动, ♻️ 日本自动, ♻️ 韩国自动, ♻️ 英国自动, ♻️ 香港自动, ♻️ 美国自动, ♻️ 台湾自动, ♻️ 自动选择, 🌐 全部节点]}
-#  - {name: microsoft, type: select, proxies: [直连, ♻️ 狮城自动, ♻️ 日本自动, ♻️ 韩国自动, ♻️ 英国自动, ♻️ 香港自动, ♻️ 美国自动, ♻️ 台湾自动, ♻️ 自动选择, 🌐 全部节点]}
+#  - {name: 🚀 默认代理, type: select, proxies: [♻️ 狮城自动, ♻️ 日本自动, ♻️ 韩国自动, ♻️ 英国自动, ♻️ 香港自动, ♻️ 美国自动, ♻️ 台湾自动, ♻️ 自动选择, 全部, 直连]}
+#  - {name: 🐟 漏网之鱼, type: select, proxies: [♻️ 狮城自动, ♻️ 日本自动, ♻️ 韩国自动, ♻️ 英国自动, ♻️ 香港自动, ♻️ 美国自动, ♻️ 台湾自动, ♻️ 自动选择, 全部, 直连]}
+#  - {name: AI, type: select, proxies: [♻️ 狮城自动, ♻️ 日本自动, ♻️ 韩国自动, ♻️ 英国自动, ♻️ 香港自动, ♻️ 美国自动, ♻️ 台湾自动, ♻️ 自动选择, 全部]}
+#  - {name: meta, type: select, proxies: [♻️ 狮城自动, ♻️ 日本自动, ♻️ 韩国自动, ♻️ 英国自动, ♻️ 香港自动, ♻️ 美国自动, ♻️ 台湾自动, ♻️ 自动选择, 全部]}
+#  - {name: twitter, type: select, proxies: [♻️ 狮城自动, ♻️ 日本自动, ♻️ 韩国自动, ♻️ 英国自动, ♻️ 香港自动, ♻️ 美国自动, ♻️ 台湾自动, ♻️ 自动选择, 全部]}
+#  - {name: telegram, type: select, proxies: [♻️ 狮城自动, ♻️ 日本自动, ♻️ 韩国自动, ♻️ 英国自动, ♻️ 香港自动, ♻️ 美国自动, ♻️ 台湾自动, ♻️ 自动选择, 全部]}
+#  - {name: tiktok, type: select, proxies: [♻️ 狮城自动, ♻️ 日本自动, ♻️ 韩国自动, ♻️ 英国自动, ♻️ 香港自动, ♻️ 美国自动, ♻️ 台湾自动, ♻️ 自动选择, 全部]}
+#  - {name: google, type: select, proxies: [♻️ 狮城自动, ♻️ 日本自动, ♻️ 韩国自动, ♻️ 英国自动, ♻️ 香港自动, ♻️ 美国自动, ♻️ 台湾自动, ♻️ 自动选择, 全部]}
+#  - {name: github, type: select, proxies: [♻️ 狮城自动, ♻️ 日本自动, ♻️ 韩国自动, ♻️ 英国自动, ♻️ 香港自动, ♻️ 美国自动, ♻️ 台湾自动, ♻️ 自动选择, 全部]}
+#  - {name: microsoft, type: select, proxies: [直连, ♻️ 狮城自动, ♻️ 日本自动, ♻️ 韩国自动, ♻️ 英国自动, ♻️ 香港自动, ♻️ 美国自动, ♻️ 台湾自动, ♻️ 自动选择, 全部]}
 
 
   # 节点手动选择
-  - {name: ♻️ 香港手动, type: select, include-all: true, filter: "(?i)(?=.*(港|HK|Hong))^((?!(台|日|韩|新|美)).)*$"}
-  - {name: ♻️ 日本手动, type: select, include-all: true, filter: "(?i)(?=.*(日|JP|Japan))^((?!(港|台|韩|新|美)).)*$"}
-  - {name: ♻️ 韩国手动, type: select, include-all: true, filter: "(?i)(?=.*(韩|KR|Korea))^((?!(港|台|日|新|美)).)*$"}
-  - {name: ♻️ 狮城手动, type: select, include-all: true, filter: "(?i)(?=.*(新加坡|SG|Singapore))^((?!(台|日|韩|美)).)*$"}
-  - {name: ♻️ 台湾手动, type: select, include-all: true, filter: "(?i)(?=.*(台|TW|Taiwan))^((?!(港|日|韩|新|美)).)*$"}
-  - {name: ♻️ 美国手动, type: select, include-all: true, filter: "(?i)(?=.*(美|US|America))^((?!(港|台|日|韩|新)).)*$"}
-  - {name: ♻️ 英国手动, type: select, include-all: true, filter: "(?i)(?=.*(英|UK|London))^((?!(港|台|日|韩|新)).)*$"}
-  - {name: ♻️ 手动选择, type: select, include-all: true, filter: "^((?!直连).)*$"}
-  - {name: 🌐 全部节点, type: select, include-all: true}
-  - {name: 🌐 测试节点, type: select, include-all: true}
+  - {name: 香港, type: select, include-all: true, filter: "(?i)(?=.*(港|HK|Hong))^((?!(台|日|韩|新|美)).)*$"}
+  - {name: 日本, type: select, include-all: true, filter: "(?i)(?=.*(日|JP|Japan))^((?!(港|台|韩|新|美)).)*$"}
+  - {name: 韩国, type: select, include-all: true, filter: "(?i)(?=.*(韩|KR|Korea))^((?!(港|台|日|新|美)).)*$"}
+  - {name: 新加坡, type: select, include-all: true, filter: "(?i)(?=.*(新加坡|SG|Singapore))^((?!(台|日|韩|美)).)*$"}
+  - {name: 台湾, type: select, include-all: true, filter: "(?i)(?=.*(台|TW|Taiwan))^((?!(港|日|韩|新|美)).)*$"}
+  - {name: 美国, type: select, include-all: true, filter: "(?i)(?=.*(美|US|America))^((?!(港|台|日|韩|新)).)*$"}
+  - {name: 英国, type: select, include-all: true, filter: "(?i)(?=.*(英|UK|London))^((?!(港|台|日|韩|新)).)*$"}
+  - {name: 全部, type: select, include-all: true}
 
-  - {name: 🚀 默认代理, type: select, proxies: [♻️ 狮城手动, ♻️ 日本手动, ♻️ 韩国手动, ♻️ 英国手动, ♻️ 香港手动, ♻️ 美国手动, ♻️ 台湾手动, ♻️ 手动选择, 🌐 全部节点, 直连]}
-  - {name: 🐟 漏网之鱼, type: select, proxies: [♻️ 狮城手动, ♻️ 日本手动, ♻️ 韩国手动, ♻️ 英国手动, ♻️ 香港手动, ♻️ 美国手动, ♻️ 台湾手动, ♻️ 手动选择, 🌐 测试节点, 直连]}
-  - {name: AI, type: select, proxies: [♻️ 狮城手动, ♻️ 日本手动, ♻️ 韩国手动, ♻️ 英国手动, ♻️ 香港手动, ♻️ 美国手动, ♻️ 台湾手动, ♻️ 手动选择, 🌐 全部节点]}
-  - {name: meta, type: select, proxies: [♻️ 狮城手动, ♻️ 日本手动, ♻️ 韩国手动, ♻️ 英国手动, ♻️ 香港手动, ♻️ 美国手动, ♻️ 台湾手动, ♻️ 手动选择, 🌐 全部节点]}
-  - {name: twitter, type: select, proxies: [♻️ 狮城手动, ♻️ 日本手动, ♻️ 韩国手动, ♻️ 英国手动, ♻️ 香港手动, ♻️ 美国手动, ♻️ 台湾手动, ♻️ 手动选择, 🌐 全部节点]}
-  - {name: telegram, type: select, proxies: [♻️ 狮城手动, ♻️ 日本手动, ♻️ 韩国手动, ♻️ 英国手动, ♻️ 香港手动, ♻️ 美国手动, ♻️ 台湾手动, ♻️ 手动选择, 🌐 全部节点]}
-  - {name: tiktok, type: select, proxies: [♻️ 狮城手动, ♻️ 日本手动, ♻️ 韩国手动, ♻️ 英国手动, ♻️ 香港手动, ♻️ 美国手动, ♻️ 台湾手动, ♻️ 手动选择, 🌐 全部节点]}
-  - {name: google, type: select, proxies: [♻️ 狮城手动, ♻️ 日本手动, ♻️ 韩国手动, ♻️ 英国手动, ♻️ 香港手动, ♻️ 美国手动, ♻️ 台湾手动, ♻️ 手动选择, 🌐 全部节点]}
-  - {name: github, type: select, proxies: [♻️ 狮城手动, ♻️ 日本手动, ♻️ 韩国手动, ♻️ 英国手动, ♻️ 香港手动, ♻️ 美国手动, ♻️ 台湾手动, ♻️ 手动选择, 🌐 全部节点]}
-  - {name: microsoft, type: select, proxies: [直连, ♻️ 狮城手动, ♻️ 日本手动, ♻️ 韩国手动, ♻️ 英国手动, ♻️ 香港手动, ♻️ 美国手动, ♻️ 台湾手动, ♻️ 手动选择, 🌐 全部节点]}
-  - {name: test, type: select, proxies: [🌐 测试节点]}
+  - {name: 🚀 默认代理, type: select, proxies: [新加坡, 日本, 韩国, 英国, 香港, 美国, 台湾, 全部, 直连]}
+  - {name: 🐟 漏网之鱼, type: select, proxies: [新加坡, 日本, 韩国, 英国, 香港, 美国, 台湾, 全部, 直连]}
+  - {name: AI, type: select, proxies: [新加坡, 日本, 韩国, 英国, 香港, 美国, 台湾, 全部]}
+  - {name: meta, type: select, proxies: [新加坡, 日本, 韩国, 英国, 香港, 美国, 台湾, 全部]}
+  - {name: twitter, type: select, proxies: [新加坡, 日本, 韩国, 英国, 香港, 美国, 台湾, 全部]}
+  - {name: telegram, type: select, proxies: [新加坡, 日本, 韩国, 英国, 香港, 美国, 台湾, 全部]}
+  - {name: tiktok, type: select, proxies: [新加坡, 日本, 韩国, 英国, 香港, 美国, 台湾, 全部]}
+  - {name: google, type: select, proxies: [新加坡, 日本, 韩国, 英国, 香港, 美国, 台湾, 全部]}
+  - {name: github, type: select, proxies: [新加坡, 日本, 韩国, 英国, 香港, 美国, 台湾, 全部]}
+  - {name: microsoft, type: select, proxies: [新加坡, 日本, 韩国, 英国, 香港, 美国, 台湾, 全部]}
+  - {name: test, type: select, proxies: [新加坡, 日本, 韩国, 英国, 香港, 美国, 台湾,  全部]}
 # 规则匹配
 rules:
   - RULE-SET,private_ip,直连,no-resolve
