@@ -92,6 +92,12 @@ dns:
   fake-ip-filter:
     - "rule-set:fakeipfilter_domain"
 
+
+
+
+
+
+
 # 出站策略
 proxy-groups:
 
