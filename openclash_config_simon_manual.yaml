@@ -109,19 +109,20 @@ proxy-groups:
   - {name: 台湾, type: select, include-all: true, filter: "(?i)(?=.*(台|TW|Taiwan))^((?!(港|日|韩|新|美)).)*$"}
   - {name: 美国, type: select, include-all: true, filter: "(?i)(?=.*(美|US|America))^((?!(港|台|日|韩|新)).)*$"}
   - {name: 英国, type: select, include-all: true, filter: "(?i)(?=.*(英|UK|London))^((?!(港|台|日|韩|新)).)*$"}
+  - {name: 澳洲, type: select, include-all: true, filter: "(?i)(?=.*(澳|aus|Sydney))^((?!(港|台|日|韩|新)).)*$"}
   - {name: 全部, type: select, include-all: true}
 
-  - {name: 默认代理, type: select, proxies: [新加坡, 日本, 韩国, 英国, 香港, 美国, 台湾, 全部, 直连]}
-  - {name: 漏网之鱼, type: select, proxies: [新加坡, 日本, 韩国, 英国, 香港, 美国, 台湾, 全部, 直连]}
-  - {name: AI, type: select, proxies: [新加坡, 日本, 韩国, 英国, 香港, 美国, 台湾, 全部]}
-  - {name: meta, type: select, proxies: [新加坡, 日本, 韩国, 英国, 香港, 美国, 台湾, 全部]}
-  - {name: twitter, type: select, proxies: [新加坡, 日本, 韩国, 英国, 香港, 美国, 台湾, 全部]}
-  - {name: telegram, type: select, proxies: [新加坡, 日本, 韩国, 英国, 香港, 美国, 台湾, 全部]}
-  - {name: tiktok, type: select, proxies: [新加坡, 日本, 韩国, 英国, 香港, 美国, 台湾, 全部]}
-  - {name: google, type: select, proxies: [新加坡, 日本, 韩国, 英国, 香港, 美国, 台湾, 全部]}
-  - {name: github, type: select, proxies: [新加坡, 日本, 韩国, 英国, 香港, 美国, 台湾, 全部]}
-  - {name: microsoft, type: select, proxies: [新加坡, 日本, 韩国, 英国, 香港, 美国, 台湾, 全部]}
-  - {name: test, type: select, proxies: [新加坡, 日本, 韩国, 英国, 香港, 美国, 台湾,  全部]}
+  - {name: 默认代理, type: select, proxies: [新加坡, 澳洲, 日本, 韩国, 英国, 香港, 美国, 台湾, 全部, 直连]}
+  - {name: 漏网之鱼, type: select, proxies: [新加坡, 澳洲, 日本, 韩国, 英国, 香港, 美国, 台湾, 全部, 直连]}
+  - {name: AI, type: select, proxies: [澳洲, 新加坡, 日本, 韩国, 英国, 香港, 美国, 台湾, 全部]}
+  - {name: meta, type: select, proxies: [澳洲, 新加坡, 日本, 韩国, 英国, 香港, 美国, 台湾, 全部]}
+  - {name: twitter, type: select, proxies: [澳洲, 新加坡, 日本, 韩国, 英国, 香港, 美国, 台湾, 全部]}
+  - {name: telegram, type: select, proxies: [新加坡, 澳洲, 日本, 韩国, 英国, 香港, 美国, 台湾, 全部]}
+  - {name: tiktok, type: select, proxies: [新加坡, 澳洲, 日本, 韩国, 英国, 香港, 美国, 台湾, 全部]}
+  - {name: google, type: select, proxies: [新加坡, 澳洲, 日本, 韩国, 英国, 香港, 美国, 台湾, 全部]}
+  - {name: github, type: select, proxies: [新加坡, 澳洲, 日本, 韩国, 英国, 香港, 美国, 台湾, 全部]}
+  - {name: microsoft, type: select, proxies: [新加坡, 澳洲, 日本, 韩国, 英国, 香港, 美国, 台湾, 全部]}
+  - {name: test, type: select, proxies: [新加坡, 澳洲, 日本, 韩国, 英国, 香港, 美国, 台湾, 全部]}
 # 规则匹配
 rules:
   - RULE-SET,private_ip,直连,no-resolve
