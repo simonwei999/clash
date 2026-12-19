@@ -138,10 +138,10 @@ proxy-groups:
   - {name: AI, type: select, proxies: [澳洲, 新加坡, 日本, 韩国, 英国, 香港, 美国, 台湾, 全部]}
   - {name: meta, type: select, proxies: [澳洲, 新加坡, 日本, 韩国, 英国, 香港, 美国, 台湾, 全部]}
   - {name: twitter, type: select, proxies: [澳洲, 新加坡, 日本, 韩国, 英国, 香港, 美国, 台湾, 全部]}
-  - {name: youtube, type: select, proxies: [澳洲, 新加坡, 日本, 韩国, 英国, 香港, 美国, 台湾, 全部]}
+  - {name: google, type: select, proxies: [澳洲, 新加坡, 日本, 韩国, 英国, 香港, 美国, 台湾, 全部]}
   - {name: telegram, type: select, proxies: [新加坡, 澳洲, 日本, 韩国, 英国, 香港, 美国, 台湾, 全部]}
   - {name: tiktok, type: select, proxies: [新加坡, 澳洲, 日本, 韩国, 英国, 香港, 美国, 台湾, 全部]}
-  - {name: google, type: select, proxies: [新加坡, 澳洲, 日本, 韩国, 英国, 香港, 美国, 台湾, 全部]}
+  - {name: youtube, type: select, proxies: [新加坡, 澳洲, 日本, 韩国, 英国, 香港, 美国, 台湾, 全部]}
   - {name: github, type: select, proxies: [新加坡, 澳洲, 日本, 韩国, 英国, 香港, 美国, 台湾, 全部]}
   - {name: microsoft, type: select, proxies: [新加坡, 澳洲, 日本, 韩国, 英国, 香港, 美国, 台湾, 全部]}
   - {name: test, type: select, proxies: [新加坡, 澳洲, 日本, 韩国, 英国, 香港, 美国, 台湾, 全部]}
