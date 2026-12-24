@@ -166,7 +166,15 @@ const ruleProviders = {
     "behavior": "domain",
     "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/github.mrs",
     "path": "./ruleset/simonwei999/github_domain.mrs"
-  },  
+  }, 
+  "youtube_domain": {
+    "type": "http",
+    "format": "mrs",
+    "interval": 86400,
+    "behavior": "domain",
+    "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/youtube.mrs",
+    "path": "./ruleset/simonwei999/youtube_domain.mrs"
+  },    
   "twitter_domain": {
     "type": "http",
     "format": "mrs",
@@ -186,11 +194,12 @@ const ruleProviders = {
 };
 
 const rules = [
-  "RULE-SET,private_ip,全局直连,no-resolve",
-  "RULE-SET,private_domain,全局直连",
-  "RULE-SET,direct1,全局直连",
+  "RULE-SET,private_ip,直连,no-resolve",
+  "RULE-SET,private_domain,直连",
+  "RULE-SET,direct1,直连",
   "RULE-SET,ai_domain,AI",
   "RULE-SET,twitter_domain,twitter",
+  "RULE-SET,youtube_domain,youtube",
   "RULE-SET,twitter_ip,twitter", 
   "RULE-SET,google_domain,google",
   "RULE-SET,google_ip,google", 
@@ -201,8 +210,8 @@ const rules = [
   "RULE-SET,meta_domain,meta",
   "RULE-SET,proxy1,默认代理",
   "RULE-SET,microsoft_domain,microsoft",
-  "RULE-SET,cn_domain,全局直连",
-  "RULE-SET,cn_ip,全局直连",
+  "RULE-SET,cn_domain,直连",
+  "RULE-SET,cn_ip,直连",
   "RULE-SET,geolocation-!cn,默认代理",
   "MATCH,漏网之鱼"
 ];
@@ -230,83 +239,90 @@ function main(config) {
   config["rules"] = rules;
 
   config["proxy-groups"] = [
-    { ...groupBaseOption, "name": "节点选择", "type": "select", "include-all": true, "icon": "https://fastly.jsdelivr.net/gh/clash-verge-rev/clash-verge-rev.github.io@main/docs/assets/icons/adjust.svg" },
-    { ...groupBaseOption, "name": "全局直连", "type": "select", "proxies": ["DIRECT"], "icon": "https://fastly.jsdelivr.net/gh/clash-verge-rev/clash-verge-rev.github.io@main/docs/assets/icons/link.svg" },
-    { ...groupBaseOption, "name": "美国-手动", "type": "select", "include-all": true, "filter": "(广美|US|美国|纽约|波特兰|达拉斯|俄勒|凤凰城|费利蒙|洛杉|圣何塞|圣克拉|西雅|芝加|🇺🇸|United States)" },
-    { ...groupBaseOption, "name": "香港-手动", "type": "select", "include-all": true, "filter": "(广港|香港|HK|Hong Kong|🇭🇰|Hong_Kong|HongKong)" },
-    { ...groupBaseOption, "name": "台湾-手动", "type": "select", "include-all": true, "filter": "(广台|台湾|台灣|TW|Tai Wan|🇹🇼|🇨🇳|TaiWan|Taiwan)" },
-    { ...groupBaseOption, "name": "日本-手动", "type": "select", "include-all": true, "filter": "(广日|日本|JP|川日|东京|大阪|泉日|埼玉|沪日|深日|🇯🇵|Japan)" },
-    { ...groupBaseOption, "name": "韩国-手动", "type": "select", "include-all": true, "filter": "(广韩|韩国|韓國|KR|首尔|春川|🇰🇷|Korea)" },
-    { ...groupBaseOption, "name": "英国-手动", "type": "select", "include-all": true, "filter": "(英国|UK|London)" },
-    { ...groupBaseOption, "name": "新加坡-手动", "type": "select", "include-all": true, "filter": "(广新|新加坡|SG|坡|狮城|🇸🇬|Singapore)" },
+    { ...groupBaseOption, "name": "手动", "type": "select", "include-all": true, "icon": "https://fastly.jsdelivr.net/gh/clash-verge-rev/clash-verge-rev.github.io@main/docs/assets/icons/adjust.svg" },
+    { ...groupBaseOption, "name": "直连", "type": "select", "proxies": ["DIRECT"], "icon": "https://fastly.jsdelivr.net/gh/clash-verge-rev/clash-verge-rev.github.io@main/docs/assets/icons/link.svg" },
+    { ...groupBaseOption, "name": "美国", "type": "select", "include-all": true, "filter": "(广美|US|美国|纽约|波特兰|达拉斯|俄勒|凤凰城|费利蒙|洛杉|圣何塞|圣克拉|西雅|芝加|🇺🇸|United States)" },
+    { ...groupBaseOption, "name": "香港", "type": "select", "include-all": true, "filter": "(广港|香港|HK|Hong Kong|🇭🇰|Hong_Kong|HongKong)" },
+    { ...groupBaseOption, "name": "台湾", "type": "select", "include-all": true, "filter": "(广台|台湾|台灣|TW|Tai Wan|🇹🇼|🇨🇳|TaiWan|Taiwan)" },
+    { ...groupBaseOption, "name": "日本", "type": "select", "include-all": true, "filter": "(广日|日本|JP|川日|东京|大阪|泉日|埼玉|沪日|深日|🇯🇵|Japan)" },
+    { ...groupBaseOption, "name": "澳洲", "type": "select", "include-all": true, "filter": "(澳大利亚|澳洲|悉尼|AUS|aus)" },
+    { ...groupBaseOption, "name": "英国", "type": "select", "include-all": true, "filter": "(英国|UK|London)" },
+    { ...groupBaseOption, "name": "新加坡", "type": "select", "include-all": true, "filter": "(广新|新加坡|SG|坡|狮城|🇸🇬|Singapore)" },
     { 
       ...groupBaseOption, 
       "name": "默认代理", 
       "type": "select", 
-      "proxies": ["新加坡-手动", "香港-手动", "美国-手动", "台湾-手动", "日本-手动", "韩国-手动", "节点选择", "英国-手动", "全局直连"], 
+      "proxies": ["新加坡", "香港", "美国", "台湾", "日本", "澳洲", "手动", "英国", "直连"], 
       "icon": "https://fastly.jsdelivr.net/gh/clash-verge-rev/clash-verge-rev.github.io@main/docs/assets/icons/apple.svg" 
     },
     { 
       ...groupBaseOption, 
       "name": "meta", 
       "type": "select", 
-      "proxies": ["新加坡-手动", "香港-手动", "美国-手动", "台湾-手动", "日本-手动", "韩国-手动", "节点选择", "英国-手动", "全局直连"], 
+      "proxies": ["澳洲", "香港", "美国", "台湾", "日本", "新加坡", "手动", "英国", "直连"], 
       "icon": "https://fastly.jsdelivr.net/gh/clash-verge-rev/clash-verge-rev.github.io@main/docs/assets/icons/apple.svg" 
     },
     { 
       ...groupBaseOption, 
       "name": "twitter", 
       "type": "select", 
-      "proxies": ["新加坡-手动", "香港-手动", "美国-手动", "台湾-手动", "日本-手动", "韩国-手动", "节点选择", "英国-手动", "全局直连"], 
+      "proxies": ["澳洲", "香港", "美国", "台湾", "日本", "新加坡", "手动", "英国", "直连"], 
+      "icon": "https://fastly.jsdelivr.net/gh/clash-verge-rev/clash-verge-rev.github.io@main/docs/assets/icons/apple.svg" 
+    },
+    { 
+      ...groupBaseOption, 
+      "name": "youtube", 
+      "type": "select", 
+      "proxies": ["新加坡", "香港", "美国", "台湾", "日本", "澳洲", "手动", "英国", "直连"], 
       "icon": "https://fastly.jsdelivr.net/gh/clash-verge-rev/clash-verge-rev.github.io@main/docs/assets/icons/apple.svg" 
     },
     { 
       ...groupBaseOption, 
       "name": "telegram", 
       "type": "select", 
-      "proxies": ["新加坡-手动", "香港-手动", "美国-手动", "台湾-手动", "日本-手动", "韩国-手动", "节点选择", "英国-手动", "全局直连"], 
+      "proxies": ["新加坡", "香港", "美国", "台湾", "日本", "澳洲", "手动", "英国", "直连"], 
       "icon": "https://fastly.jsdelivr.net/gh/clash-verge-rev/clash-verge-rev.github.io@main/docs/assets/icons/apple.svg" 
     },    
     { 
       ...groupBaseOption, 
       "name": "tiktok", 
       "type": "select", 
-      "proxies": ["新加坡-手动", "香港-手动", "美国-手动", "台湾-手动", "日本-手动", "韩国-手动", "节点选择", "英国-手动", "全局直连"], 
+      "proxies": ["新加坡", "香港", "美国", "台湾", "日本", "澳洲", "手动", "英国", "直连"], 
       "icon": "https://fastly.jsdelivr.net/gh/clash-verge-rev/clash-verge-rev.github.io@main/docs/assets/icons/apple.svg" 
     },    
     { 
       ...groupBaseOption, 
       "name": "google", 
       "type": "select", 
-      "proxies": ["新加坡-手动", "香港-手动", "美国-手动", "台湾-手动", "日本-手动", "韩国-手动", "节点选择", "英国-手动", "全局直连"], 
+      "proxies": ["澳洲", "香港", "美国", "台湾", "日本", "新加坡", "手动", "英国", "直连"], 
       "icon": "https://fastly.jsdelivr.net/gh/clash-verge-rev/clash-verge-rev.github.io@main/docs/assets/icons/apple.svg" 
     },    
     { 
       ...groupBaseOption, 
       "name": "github", 
       "type": "select", 
-      "proxies": ["新加坡-手动", "香港-手动", "美国-手动", "台湾-手动", "日本-手动", "韩国-手动", "节点选择", "英国-手动", "全局直连"], 
+      "proxies": ["新加坡", "香港", "美国", "台湾", "日本", "澳洲", "手动", "英国", "直连"], 
       "icon": "https://fastly.jsdelivr.net/gh/clash-verge-rev/clash-verge-rev.github.io@main/docs/assets/icons/apple.svg" 
     },       
     { 
       ...groupBaseOption, 
       "name": "microsoft", 
       "type": "select", 
-      "proxies": ["全局直连", "新加坡-手动", "美国-手动", "台湾-手动", "日本-手动", "韩国-手动", "节点选择", "英国-手动", "香港-手动"], 
+      "proxies": ["直连", "新加坡", "美国", "台湾", "日本", "澳洲", "手动", "英国", "香港"], 
       "icon": "https://fastly.jsdelivr.net/gh/clash-verge-rev/clash-verge-rev.github.io@main/docs/assets/icons/apple.svg" 
     },
     { 
       ...groupBaseOption, 
       "name": "AI", 
       "type": "select", 
-      "proxies": ["美国-手动", "香港-手动", "台湾-手动", "日本-手动", "新加坡-手动", "韩国-手动", "节点选择", "英国-手动"], 
+      "proxies": ["澳洲", "香港", "台湾", "日本", "美国", "新加坡", "手动", "英国"], 
       "icon": "https://fastly.jsdelivr.net/gh/clash-verge-rev/clash-verge-rev.github.io@main/docs/assets/icons/apple.svg" 
     },
     { 
       ...groupBaseOption, 
       "name": "漏网之鱼", 
       "type": "select", 
-      "proxies": ["默认代理", "节点选择", "全局直连"], 
+      "proxies": ["直连", "新加坡", "美国", "台湾", "日本", "澳洲", "手动", "英国", "香港"], 
       "icon": "https://fastly.jsdelivr.net/gh/clash-verge-rev/clash-verge-rev.github.io@main/docs/assets/icons/fish.svg" 
     }
   ];
@@ -317,3 +333,4 @@ function main(config) {
 
   return config;
 }
+
