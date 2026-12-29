@@ -10,9 +10,10 @@ Oracle防回收安装指南：
 https://github.com/TianXiaoQiang0621/oracle-cloud-anti-reclaim/blob/main/docs/INSTALLATION.md
 
 Cloudshell操作方法：
-1.upload ssh-key.key;
-chmod 600 ssh-key.key
-ssh -i ssh-key.key ubuntu@IP
+- upload ssh-key.key;
+- chmod 600 ssh-key.key
+- ssh -i ssh-key.key ubuntu@IP
+
 
 
 
