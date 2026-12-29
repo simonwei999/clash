@@ -1,0 +1,4 @@
+# 删除定时代码
+crontab -l 2>/dev/null | grep -v "sha256sum" | crontab -
+# 每小时运行1次，在第10分钟运行
+(crontab -l 2>/dev/null | grep -v "sha256sum"; echo "10 * * * * timeout 240s nice -n 19 dd if=/dev/zero bs=1M | nice -n 19 sha256sum > /dev/null 2>&1") | crontab - && crontab -l
