@@ -137,18 +137,18 @@ proxy-groups:
   - {name: 澳洲, type: select, include-all: true, filter: "(?i)(?=.*(澳大利亚|aus|Sydney))^((?!(港|台|日|韩|新)).)*$"}
   - {name: 全部, type: select, include-all: true}
 
-  - {name: 默认代理, type: select, proxies: [澳洲, 新加坡, ⚡固定出口, 🔒入口, 日本, 韩国, 英国, 香港, 美国, 台湾, 全部, 直连]}
-  - {name: 漏网之鱼, type: select, proxies: [澳洲, 新加坡, ⚡固定出口, 🔒入口, 日本, 韩国, 英国, 香港, 美国, 台湾, 全部, 直连]}
-  - {name: AI, type: select, proxies: [澳洲, 新加坡, ⚡固定出口, 🔒入口, 日本, 韩国, 英国, 香港, 美国, 台湾, 全部]}
-  - {name: meta, type: select, proxies: [澳洲, 新加坡, ⚡固定出口, 🔒入口, 日本, 韩国, 英国, 香港, 美国, 台湾, 全部]}
-  - {name: twitter, type: select, proxies: [澳洲, 新加坡, ⚡固定出口, 🔒入口, 日本, 韩国, 英国, 香港, 美国, 台湾, 全部]}
-  - {name: youtube, type: select, proxies: [澳洲, 新加坡, ⚡固定出口, 🔒入口, 日本, 韩国, 英国, 香港, 美国, 台湾, 全部]}
-  - {name: telegram, type: select, proxies: [新加坡, ⚡固定出口, 🔒入口, 日本, 澳洲, 韩国, 英国, 香港, 美国, 台湾, 全部]}
-  - {name: tiktok, type: select, proxies: [新加坡, ⚡固定出口, 🔒入口, 日本, 韩国, 英国, 香港, 美国, 台湾, 澳洲, 全部]}
-  - {name: google, type: select, proxies: [澳洲, 新加坡, ⚡固定出口, 🔒入口, 日本, 韩国, 英国, 香港, 美国, 台湾, 全部]}
-  - {name: github, type: select, proxies: [澳洲, 新加坡, ⚡固定出口, 🔒入口, 日本, 韩国, 英国, 香港, 美国, 台湾, 全部]}
-  - {name: microsoft, type: select, proxies: [澳洲, 新加坡, ⚡固定出口, 🔒入口, 日本, 韩国, 英国, 香港, 美国, 台湾, 全部, 直连]}
-  - {name: test, type: select, proxies: [澳洲, 新加坡, ⚡固定出口, 🔒入口, 日本, 韩国, 英国, 香港, 美国, 台湾, 全部, 直连]}
+  - {name: 默认代理, type: select, proxies: [美国, 🔒入口,⚡固定出口, 全部, 新加坡, 日本, 韩国, 英国, 香港, 澳洲, 台湾, 直连]}
+  - {name: 漏网之鱼, type: select, proxies: [美国, 🔒入口,⚡固定出口, 全部, 新加坡, 日本, 韩国, 英国, 香港, 澳洲, 台湾, 直连]}
+  - {name: AI, type: select, proxies: [美国, 🔒入口,⚡固定出口, 全部, 新加坡, 日本, 韩国, 英国, 香港, 澳洲, 台湾, 直连]}
+  - {name: meta, type: select, proxies: [美国, 🔒入口,⚡固定出口, 全部, 新加坡, 日本, 韩国, 英国, 香港, 澳洲, 台湾, 直连]}
+  - {name: twitter, type: select, proxies: [美国, 🔒入口,⚡固定出口, 全部, 新加坡, 日本, 韩国, 英国, 香港, 澳洲, 台湾, 直连]}
+  - {name: youtube, type: select, proxies: [美国, 🔒入口,⚡固定出口, 全部, 新加坡, 日本, 韩国, 英国, 香港, 澳洲, 台湾, 直连]}
+  - {name: telegram, type: select, proxies: [美国, 🔒入口,⚡固定出口, 全部, 新加坡, 日本, 韩国, 英国, 香港, 澳洲, 台湾, 直连]}
+  - {name: tiktok, type: select, proxies: [美国, 🔒入口,⚡固定出口, 全部, 新加坡, 日本, 韩国, 英国, 香港, 澳洲, 台湾, 直连]}
+  - {name: google, type: select, proxies: [美国, 🔒入口,⚡固定出口, 全部, 新加坡, 日本, 韩国, 英国, 香港, 澳洲, 台湾, 直连]}
+  - {name: github, type: select, proxies: [美国, 🔒入口,⚡固定出口, 全部, 新加坡, 日本, 韩国, 英国, 香港, 澳洲, 台湾, 直连]}
+  - {name: microsoft, type: select, proxies: [美国, 🔒入口,⚡固定出口, 全部, 新加坡, 日本, 韩国, 英国, 香港, 澳洲, 台湾, 直连]}
+  - {name: test, type: select, proxies: [美国, 🔒入口,⚡固定出口, 全部, 新加坡, 日本, 韩国, 英国, 香港, 澳洲, 台湾, 直连]}
 
 # 规则匹配
 rules:
