@@ -104,27 +104,27 @@ proxy-groups:
 
   # ================= 1. 链式代理配置 (核心新增) =================
   # 此为入口中转地址
-  - name: "🔒入口"
+  - name: "⚡入口"
     type: select
     use:
       - Airport1
 
   # 使用Airport2 作为出口，入口订阅地址作为入口
-  - name: "⚡固定出口"
+  - name: "🔒出口"
     type: select
     use:
       - Airport2
-    dialer-proxy: "🔒入口"
+    dialer-proxy: "⚡入口"
   # ============================================================
   # 改为 url-test 自动测试并选择延迟最低的 EdgeTunnel 前置入口
-  #- name: "⚡固定出口"
+  #- name: "🔒出口"
   #  type: url-test
   #  url: "https://www.gstatic.com/generate_204"
   #  interval: 300
   #  tolerance: 50 # 延迟相差 50ms 以内不频繁切换，保证连接稳定
   #  use:
   #    - Airport2
-  #  dialer-proxy: "🔒入口"
+  #  dialer-proxy: "⚡入口"
 
   # 节点手动选择
   - {name: 香港, type: select, include-all: true, filter: "(?i)(?=.*(港|HK|Hong))^((?!(台|日|韩|新|美)).)*$"}
@@ -137,18 +137,18 @@ proxy-groups:
   - {name: 澳洲, type: select, include-all: true, filter: "(?i)(?=.*(澳大利亚|aus|Sydney))^((?!(港|台|日|韩|新)).)*$"}
   - {name: 全部, type: select, include-all: true}
 
-  - {name: 默认代理, type: select, proxies: [美国, 🔒入口,⚡固定出口, 全部, 新加坡, 日本, 韩国, 英国, 香港, 澳洲, 台湾, 直连]}
-  - {name: 漏网之鱼, type: select, proxies: [美国, 🔒入口,⚡固定出口, 全部, 新加坡, 日本, 韩国, 英国, 香港, 澳洲, 台湾, 直连]}
-  - {name: AI, type: select, proxies: [美国, 🔒入口,⚡固定出口, 全部, 新加坡, 日本, 韩国, 英国, 香港, 澳洲, 台湾, 直连]}
-  - {name: meta, type: select, proxies: [美国, 🔒入口,⚡固定出口, 全部, 新加坡, 日本, 韩国, 英国, 香港, 澳洲, 台湾, 直连]}
-  - {name: twitter, type: select, proxies: [美国, 🔒入口,⚡固定出口, 全部, 新加坡, 日本, 韩国, 英国, 香港, 澳洲, 台湾, 直连]}
-  - {name: youtube, type: select, proxies: [美国, 🔒入口,⚡固定出口, 全部, 新加坡, 日本, 韩国, 英国, 香港, 澳洲, 台湾, 直连]}
-  - {name: telegram, type: select, proxies: [美国, 🔒入口,⚡固定出口, 全部, 新加坡, 日本, 韩国, 英国, 香港, 澳洲, 台湾, 直连]}
-  - {name: tiktok, type: select, proxies: [美国, 🔒入口,⚡固定出口, 全部, 新加坡, 日本, 韩国, 英国, 香港, 澳洲, 台湾, 直连]}
-  - {name: google, type: select, proxies: [美国, 🔒入口,⚡固定出口, 全部, 新加坡, 日本, 韩国, 英国, 香港, 澳洲, 台湾, 直连]}
-  - {name: github, type: select, proxies: [美国, 🔒入口,⚡固定出口, 全部, 新加坡, 日本, 韩国, 英国, 香港, 澳洲, 台湾, 直连]}
-  - {name: microsoft, type: select, proxies: [美国, 🔒入口,⚡固定出口, 全部, 新加坡, 日本, 韩国, 英国, 香港, 澳洲, 台湾, 直连]}
-  - {name: test, type: select, proxies: [美国, 🔒入口,⚡固定出口, 全部, 新加坡, 日本, 韩国, 英国, 香港, 澳洲, 台湾, 直连]}
+  - {name: 默认代理, type: select, proxies: [美国, ⚡入口,🔒出口, 全部, 新加坡, 日本, 韩国, 英国, 香港, 澳洲, 台湾, 直连]}
+  - {name: 漏网之鱼, type: select, proxies: [美国, ⚡入口,🔒出口, 全部, 新加坡, 日本, 韩国, 英国, 香港, 澳洲, 台湾, 直连]}
+  - {name: AI, type: select, proxies: [美国, ⚡入口,🔒出口, 全部, 新加坡, 日本, 韩国, 英国, 香港, 澳洲, 台湾, 直连]}
+  - {name: meta, type: select, proxies: [美国, ⚡入口,🔒出口, 全部, 新加坡, 日本, 韩国, 英国, 香港, 澳洲, 台湾, 直连]}
+  - {name: twitter, type: select, proxies: [美国, ⚡入口,🔒出口, 全部, 新加坡, 日本, 韩国, 英国, 香港, 澳洲, 台湾, 直连]}
+  - {name: youtube, type: select, proxies: [美国, ⚡入口,🔒出口, 全部, 新加坡, 日本, 韩国, 英国, 香港, 澳洲, 台湾, 直连]}
+  - {name: telegram, type: select, proxies: [美国, ⚡入口,🔒出口, 全部, 新加坡, 日本, 韩国, 英国, 香港, 澳洲, 台湾, 直连]}
+  - {name: tiktok, type: select, proxies: [美国, ⚡入口,🔒出口, 全部, 新加坡, 日本, 韩国, 英国, 香港, 澳洲, 台湾, 直连]}
+  - {name: google, type: select, proxies: [美国, ⚡入口,🔒出口, 全部, 新加坡, 日本, 韩国, 英国, 香港, 澳洲, 台湾, 直连]}
+  - {name: github, type: select, proxies: [美国, ⚡入口,🔒出口, 全部, 新加坡, 日本, 韩国, 英国, 香港, 澳洲, 台湾, 直连]}
+  - {name: microsoft, type: select, proxies: [美国, ⚡入口,🔒出口, 全部, 新加坡, 日本, 韩国, 英国, 香港, 澳洲, 台湾, 直连]}
+  - {name: test, type: select, proxies: [美国, ⚡入口,🔒出口, 全部, 新加坡, 日本, 韩国, 英国, 香港, 澳洲, 台湾, 直连]}
 
 # 规则匹配
 rules:
