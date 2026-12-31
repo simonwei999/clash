@@ -252,77 +252,77 @@ function main(config) {
       ...groupBaseOption, 
       "name": "默认代理", 
       "type": "select", 
-      "proxies": ["新加坡", "香港", "美国", "台湾", "日本", "澳洲", "手动", "英国", "直连"], 
+      "proxies": ["美国", "新加坡", "手动", "台湾", "日本", "澳洲", "香港", "英国", "直连"], 
       "icon": "https://fastly.jsdelivr.net/gh/clash-verge-rev/clash-verge-rev.github.io@main/docs/assets/icons/apple.svg" 
     },
     { 
       ...groupBaseOption, 
       "name": "meta", 
       "type": "select", 
-      "proxies": ["澳洲", "香港", "美国", "台湾", "日本", "新加坡", "手动", "英国", "直连"], 
+      "proxies": ["美国", "新加坡", "手动", "台湾", "日本", "澳洲", "香港", "英国", "直连"], 
       "icon": "https://fastly.jsdelivr.net/gh/clash-verge-rev/clash-verge-rev.github.io@main/docs/assets/icons/apple.svg" 
     },
     { 
       ...groupBaseOption, 
       "name": "twitter", 
       "type": "select", 
-      "proxies": ["澳洲", "香港", "美国", "台湾", "日本", "新加坡", "手动", "英国", "直连"], 
+      "proxies": ["美国", "新加坡", "手动", "台湾", "日本", "澳洲", "香港", "英国", "直连"], 
       "icon": "https://fastly.jsdelivr.net/gh/clash-verge-rev/clash-verge-rev.github.io@main/docs/assets/icons/apple.svg" 
     },
     { 
       ...groupBaseOption, 
       "name": "youtube", 
       "type": "select", 
-      "proxies": ["新加坡", "香港", "美国", "台湾", "日本", "澳洲", "手动", "英国", "直连"], 
+      "proxies": ["美国", "新加坡", "手动", "台湾", "日本", "澳洲", "香港", "英国", "直连"], 
       "icon": "https://fastly.jsdelivr.net/gh/clash-verge-rev/clash-verge-rev.github.io@main/docs/assets/icons/apple.svg" 
     },
     { 
       ...groupBaseOption, 
       "name": "telegram", 
       "type": "select", 
-      "proxies": ["新加坡", "香港", "美国", "台湾", "日本", "澳洲", "手动", "英国", "直连"], 
+      "proxies": ["美国", "新加坡", "手动", "台湾", "日本", "澳洲", "香港", "英国", "直连"], 
       "icon": "https://fastly.jsdelivr.net/gh/clash-verge-rev/clash-verge-rev.github.io@main/docs/assets/icons/apple.svg" 
     },    
     { 
       ...groupBaseOption, 
       "name": "tiktok", 
       "type": "select", 
-      "proxies": ["新加坡", "香港", "美国", "台湾", "日本", "澳洲", "手动", "英国", "直连"], 
+      "proxies": ["美国", "新加坡", "手动", "台湾", "日本", "澳洲", "香港", "英国", "直连"], 
       "icon": "https://fastly.jsdelivr.net/gh/clash-verge-rev/clash-verge-rev.github.io@main/docs/assets/icons/apple.svg" 
     },    
     { 
       ...groupBaseOption, 
       "name": "google", 
       "type": "select", 
-      "proxies": ["澳洲", "香港", "美国", "台湾", "日本", "新加坡", "手动", "英国", "直连"], 
+      "proxies": ["美国", "新加坡", "手动", "台湾", "日本", "澳洲", "香港", "英国", "直连"], 
       "icon": "https://fastly.jsdelivr.net/gh/clash-verge-rev/clash-verge-rev.github.io@main/docs/assets/icons/apple.svg" 
     },    
     { 
       ...groupBaseOption, 
       "name": "github", 
       "type": "select", 
-      "proxies": ["新加坡", "香港", "美国", "台湾", "日本", "澳洲", "手动", "英国", "直连"], 
+      "proxies": ["美国", "新加坡", "手动", "台湾", "日本", "澳洲", "香港", "英国", "直连"], 
       "icon": "https://fastly.jsdelivr.net/gh/clash-verge-rev/clash-verge-rev.github.io@main/docs/assets/icons/apple.svg" 
     },       
     { 
       ...groupBaseOption, 
       "name": "microsoft", 
       "type": "select", 
-      "proxies": ["直连", "新加坡", "美国", "台湾", "日本", "澳洲", "手动", "英国", "香港"], 
+      "proxies": ["美国", "新加坡", "手动", "台湾", "日本", "澳洲", "香港", "英国", "直连"], 
       "icon": "https://fastly.jsdelivr.net/gh/clash-verge-rev/clash-verge-rev.github.io@main/docs/assets/icons/apple.svg" 
     },
     { 
       ...groupBaseOption, 
       "name": "AI", 
       "type": "select", 
-      "proxies": ["澳洲", "香港", "台湾", "日本", "美国", "新加坡", "手动", "英国"], 
+      "proxies": ["美国", "新加坡", "手动", "台湾", "日本", "澳洲", "香港", "英国", "直连"], 
       "icon": "https://fastly.jsdelivr.net/gh/clash-verge-rev/clash-verge-rev.github.io@main/docs/assets/icons/apple.svg" 
     },
     { 
       ...groupBaseOption, 
       "name": "漏网之鱼", 
       "type": "select", 
-      "proxies": ["直连", "新加坡", "美国", "台湾", "日本", "澳洲", "手动", "英国", "香港"], 
+      "proxies": ["美国", "新加坡", "手动", "台湾", "日本", "澳洲", "香港", "英国", "直连"], 
       "icon": "https://fastly.jsdelivr.net/gh/clash-verge-rev/clash-verge-rev.github.io@main/docs/assets/icons/fish.svg" 
     }
   ];
