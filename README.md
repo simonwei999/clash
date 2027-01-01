@@ -6,6 +6,10 @@
 AUS的IP地址 （52.64.150.97）
 https://aus.simonwei2.cc.cd:2053/bTvvq68I6GhrBmebDB/
 
+Oracle的地址 :
+https://us.simonwei2.cc.cd:2053/qC7OPlpvGdHLUYHMLY/
+
+
 Oracle防回收安装指南：
 https://github.com/TianXiaoQiang0621/oracle-cloud-anti-reclaim/blob/main/docs/INSTALLATION.md
 
